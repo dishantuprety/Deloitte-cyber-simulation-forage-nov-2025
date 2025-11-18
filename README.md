@@ -3,48 +3,48 @@ This repository showcases the work completed as part of the Deloitte Australia C
 
 Simulation Includes
 
--Reading and analyzing web activity logs to identify abnormal or high-risk patterns
--Supporting a client during a cybersecurity breach, providing insights and recommendations
--Investigating suspicious user activity based on HTTP logs, timestamps, authentication behavior, and access anomalies
+- Reading and analyzing web activity logs to identify abnormal or high-risk patterns
+- Supporting a client during a cybersecurity breach, providing insights and recommendations
+- Investigating suspicious user activity based on HTTP logs, timestamps, authentication behavior, and access anomalies
 
 Project Structure
 
--Web Activity Log Analysis – Scripts and notes used to review and investigate suspicious events.
--Incident Response Summary – A written summary outlining breach interpretation, user activity assessment, and triage decisions.
+- Web Activity Log Analysis – Scripts and notes used to review and investigate suspicious events.
+- Incident Response Summary – A written summary outlining breach interpretation, user activity assessment, and triage decisions.
 
 Cybersecurity Investigation Workflow (Summary)
 
 1. Log Assessment
--Review raw web activity logs
--Identify anomalies such as repeated login failures, unauthorized access attempts, unusual endpoints, or abnormal traffic patterns
+- Review raw web activity logs
+- Identify anomalies such as repeated login failures, unauthorized access attempts, unusual endpoints, or abnormal traffic patterns
 
 2. Suspicious Activity Identification
--Flag suspicious users based on:
-  -HTTP 401/403 errors
-  -Sudden access spikes
-  -Access to admin or restricted URLs
-  -Odd time-of-day behavior
+- Flag suspicious users based on:
+  - HTTP 401/403 errors
+  - Sudden access spikes
+  - Access to admin or restricted URLs
+  - Odd time-of-day behavior
 
 3. Incident Analysis
--Determine whether activity indicates account compromise or malicious intent
--Map events in chronological order to understand the attack pattern
--Document potential threats, affected areas, and severity
+- Determine whether activity indicates account compromise or malicious intent
+- Map events in chronological order to understand the attack pattern
+- Document potential threats, affected areas, and severity
 
 4. Recommendations
--Suggest mitigation steps such as password resets, MFA enforcement, log monitoring, IP blocking, or policy updates
--Provide insights for reducing future exposure
+- Suggest mitigation steps such as password resets, MFA enforcement, log monitoring, IP blocking, or policy updates
+- Provide insights for reducing future exposure
 
 5. Reporting
--Prepare a short incident summary
--Communicate findings clearly for stakeholders
+- Prepare a short incident summary
+- Communicate findings clearly for stakeholders
 
 Key Learnings
 
--Log analysis is essential for discovering suspicious behavior early
--Even basic patterns (status codes, timestamps, request frequency) can reveal credible threats
--Clear documentation and structured investigation significantly improve incident response
--Identifying anomalous behavior requires both technical skill and analytical thinking
--Collaboration between teams (IT, security, operations) strengthens breach handling
+- Log analysis is essential for discovering suspicious behavior early
+- Even basic patterns (status codes, timestamps, request frequency) can reveal credible threats
+- Clear documentation and structured investigation significantly improve incident response
+- Identifying anomalous behavior requires both technical skill and analytical thinking
+- Collaboration between teams (IT, security, operations) strengthens breach handling
 
 Acknowledgment
 
